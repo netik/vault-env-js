@@ -31,6 +31,6 @@
     "standard": "^6.0.8",
     "tape": "^4.5.1",
     "through2-linereader": "0.0.1",
-    "tmp": "0.0.28"
+    "tmp": "0.2.6"
   }
 }
